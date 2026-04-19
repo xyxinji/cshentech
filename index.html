@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jinzhou Chensheng Technology Co., Ltd. - Professional Software Development & Services</title>
+    <meta name="description" content="Jinzhou Chensheng Technology Co., Ltd. specializes in high-quality software development, application solutions, and technical services for global users.">
+    <meta name="company" content="Jinzhou Chensheng Technology Co., Ltd.">
+    <meta name="business" content="Software Development and Technical Services">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f8f9fa;
+            color: #2c3e50;
+            line-height: 1.6;
+        }
+
+        /* Header & Navigation */
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 1.2rem 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 600;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 2rem;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #3498db;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #3498db, #2980b9);
+            color: white;
+            padding: 4rem 0;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* Main Content Sections */
+        .section {
+            padding: 3rem 0;
+            background-color: white;
+            margin-bottom: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .section h2 {
+            color: #2c3e50;
+            font-size: 2rem;
+            text-align: center;
+            margin-bottom: 2rem;
+            position: relative;
+        }
+
+        .section h2::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 3px;
+            background-color: #3498db;
+            margin: 10px auto;
+        }
+
+        /* About Company */
+        .about-content {
+            max-width: 900px;
+            margin: 0 auto;
+            text-align: center;
+            font-size: 1.1rem;
+        }
+
+        /* Core Business Section */
+        .business-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .business-card {
+            padding: 2rem;
+            background-color: #f8f9fa;
+            border-radius: 8px;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .business-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .business-card h3 {
+            color: #2980b9;
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 2rem;
+        }
+
+        footer p {
+            font-size: 1rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            nav ul {
+                margin-top: 1rem;
+            }
+
+            nav ul li {
+                margin: 0 1rem;
+            }
+
+            .hero h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container header-content">
+            <div class="logo">Jinzhou Chensheng Technology</div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#business">Core Business</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <h1>Jinzhou Chensheng Technology Co., Ltd.</h1>
+            <p>Professional Software Development & Innovative Technical Services</p>
+        </div>
+    </section>
+
+    <main class="container">
+        <!-- About Company Section -->
+        <section id="about" class="section">
+            <h2>About Our Company</h2>
+            <div class="about-content">
+                <p>Jinzhou Chensheng Technology Co., Ltd. is a professional technology enterprise focused on software development and related technical services. We are committed to providing high-quality, reliable, and innovative software solutions to meet the diverse needs of global users.</p>
+                <br>
+                <p>Our core business revolves around software development, application design, and professional technical support services, adhering to industry standards and best practices in all our operations.</p>
+            </div>
+        </section>
+
+        <!-- Core Business Section (Emphasized) -->
+        <section id="business" class="section">
+            <h2>Core Business & Services</h2>
+            <div class="business-grid">
+                <div class="business-card">
+                    <h3>Software Development</h3>
+                    <p>Specialized in custom software development, mobile application development, and cross-platform software solutions with robust functionality and excellent user experience.</p>
+                </div>
+                <div class="business-card">
+                    <h3>Technical Services</h3>
+                    <p>Comprehensive technical support, software maintenance, and optimization services to ensure stable and efficient operation of all developed software products.</p>
+                </div>
+                <div class="business-card">
+                    <h3>Application Solutions</h3>
+                    <p>Design and implementation of professional application solutions tailored to different market demands, focusing on quality and user satisfaction.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Jinzhou Chensheng Technology Co., Ltd. All Rights Reserved.</p>
+            <p>Professional Software Development & Technical Services Provider</p>
+        </div>
+    </footer>
+</body>
+</html>
